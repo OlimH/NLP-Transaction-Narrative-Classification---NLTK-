@@ -1,0 +1,1501 @@
+transaction_description,category
+Unusual transfer to unknown account id ref,Suspicious
+Refund credited online acct,Refund
+Purchased electronics acct ref,Purchase
+Internal funds transfer num ref,Transfer
+Multiple rapid transactions acct num,Suspicious
+Bank-to-bank transfer id ref,Transfer
+Refund for cancelled order payment txn,Refund
+Refund credited txn txn,Refund
+Payroll credit ref acct,Salary
+Returned product payment online txn,Refund
+Account transfer initiated acct acct,Transfer
+Payment refunded acct id,Refund
+Bank-to-bank transfer online ref,Transfer
+Account transfer initiated acct acct,Transfer
+Payment at Amazon online ref,Purchase
+Suspicious foreign transaction id online,Suspicious
+Internal funds transfer txn num,Transfer
+Account transfer initiated id txn,Transfer
+Payment at Amazon txn ref,Purchase
+Multiple rapid transactions txn ref,Suspicious
+Payroll credit online online,Salary
+Salary payment from employer payment num,Salary
+Unusual transfer to unknown account acct online,Suspicious
+Payment refunded ref num,Refund
+Refund for cancelled order ref txn,Refund
+Payment at Amazon acct payment,Purchase
+Payroll credit ref txn,Salary
+Internal funds transfer txn id,Transfer
+Multiple rapid transactions num payment,Suspicious
+Salary payment from employer ref txn,Salary
+Payment at Amazon txn acct,Purchase
+Unusual transfer to unknown account num online,Suspicious
+Refund for cancelled order ref payment,Refund
+Returned product payment id txn,Refund
+Transferred to savings account id payment,Transfer
+Bought groceries acct txn,Purchase
+Salary transferred txn acct,Salary
+Bank-to-bank transfer txn online,Transfer
+Transfer to John Doe id online,Transfer
+Refund credited num num,Refund
+Transferred to savings account online online,Transfer
+Bank-to-bank transfer num id,Transfer
+Large cash withdrawal txn id,Suspicious
+Suspicious foreign transaction acct txn,Suspicious
+Refund for cancelled order txn online,Refund
+High-value transfer alert payment payment,Suspicious
+Salary transferred id txn,Salary
+Salary transferred payment num,Salary
+Large cash withdrawal acct acct,Suspicious
+Paid for restaurant acct acct,Purchase
+Bought groceries txn acct,Purchase
+Bank-to-bank transfer acct online,Transfer
+Multiple rapid transactions online acct,Suspicious
+Unusual transfer to unknown account ref txn,Suspicious
+Refund credited num ref,Refund
+Multiple rapid transactions id id,Suspicious
+Returned product payment payment txn,Refund
+Monthly salary deposit online payment,Salary
+Returned product payment payment num,Refund
+Payroll credit acct online,Salary
+Large cash withdrawal ref online,Suspicious
+Paid for restaurant acct acct,Purchase
+Payroll credit num txn,Salary
+Bank-to-bank transfer txn online,Transfer
+Multiple rapid transactions id acct,Suspicious
+Refund for cancelled order num payment,Refund
+Transfer to John Doe txn id,Transfer
+Salary payment from employer acct payment,Salary
+Monthly salary deposit online txn,Salary
+Suspicious foreign transaction acct payment,Suspicious
+Bought groceries online payment,Purchase
+Multiple rapid transactions txn acct,Suspicious
+Online shopping payment online txn,Purchase
+Refund for cancelled order id acct,Refund
+Refund for cancelled order payment payment,Refund
+Payment refunded ref id,Refund
+Direct deposit salary txn id,Salary
+Unusual transfer to unknown account num id,Suspicious
+Salary payment from employer acct ref,Salary
+Paid for restaurant online txn,Purchase
+Salary transferred online online,Salary
+Large cash withdrawal online online,Suspicious
+Suspicious foreign transaction txn payment,Suspicious
+Direct deposit salary num ref,Salary
+Internal funds transfer num num,Transfer
+Monthly salary deposit txn id,Salary
+Account transfer initiated ref payment,Transfer
+Payroll credit txn online,Salary
+Purchased electronics acct num,Purchase
+Payment refunded acct id,Refund
+Paid for restaurant id num,Purchase
+Transfer to John Doe online txn,Transfer
+Purchased electronics online id,Purchase
+Suspicious foreign transaction ref id,Suspicious
+Salary transferred num ref,Salary
+Transferred to savings account txn online,Transfer
+Salary payment from employer payment payment,Salary
+Transfer to John Doe online acct,Transfer
+Paid for restaurant online payment,Purchase
+Purchased electronics ref id,Purchase
+Direct deposit salary id online,Salary
+Transferred to savings account num ref,Transfer
+Monthly salary deposit txn num,Salary
+Unusual transfer to unknown account payment ref,Suspicious
+Suspicious foreign transaction online txn,Suspicious
+Internal funds transfer payment ref,Transfer
+Large cash withdrawal id id,Suspicious
+Returned product payment payment online,Refund
+Bought groceries acct ref,Purchase
+Suspicious foreign transaction txn txn,Suspicious
+Unusual transfer to unknown account payment id,Suspicious
+Account transfer initiated online online,Transfer
+Payment at Amazon num num,Purchase
+Payment refunded num acct,Refund
+Payroll credit id num,Salary
+Returned product payment acct online,Refund
+Unusual transfer to unknown account online id,Suspicious
+Suspicious foreign transaction acct payment,Suspicious
+Multiple rapid transactions payment online,Suspicious
+Account transfer initiated online id,Transfer
+Bought groceries num acct,Purchase
+Refund for cancelled order id txn,Refund
+Refund from Amazon num id,Refund
+Account transfer initiated ref acct,Transfer
+Returned product payment online id,Refund
+Account transfer initiated num acct,Transfer
+Large cash withdrawal acct num,Suspicious
+Suspicious foreign transaction id id,Suspicious
+Paid for restaurant online txn,Purchase
+Multiple rapid transactions ref num,Suspicious
+Direct deposit salary payment txn,Salary
+Suspicious foreign transaction id num,Suspicious
+High-value transfer alert online num,Suspicious
+Refund from Amazon payment payment,Refund
+Bought groceries online txn,Purchase
+Suspicious foreign transaction acct txn,Suspicious
+Internal funds transfer acct payment,Transfer
+Bank-to-bank transfer payment payment,Transfer
+Transferred to savings account payment payment,Transfer
+Internal funds transfer num num,Transfer
+Purchased electronics ref online,Purchase
+Refund from Amazon ref ref,Refund
+Unusual transfer to unknown account txn txn,Suspicious
+Account transfer initiated id id,Transfer
+Returned product payment ref acct,Refund
+Monthly salary deposit online txn,Salary
+Payroll credit payment online,Salary
+Bought groceries acct id,Purchase
+High-value transfer alert id txn,Suspicious
+Online shopping payment txn num,Purchase
+Unusual transfer to unknown account id id,Suspicious
+Bank-to-bank transfer num num,Transfer
+Returned product payment id online,Refund
+Online shopping payment online id,Purchase
+Bought groceries payment payment,Purchase
+Bought groceries num acct,Purchase
+Suspicious foreign transaction payment acct,Suspicious
+Unusual transfer to unknown account ref num,Suspicious
+Online shopping payment ref id,Purchase
+Large cash withdrawal acct id,Suspicious
+Refund from Amazon id online,Refund
+Large cash withdrawal online online,Suspicious
+Salary transferred id ref,Salary
+Salary transferred num num,Salary
+Refund credited payment online,Refund
+Returned product payment id payment,Refund
+Purchased electronics online id,Purchase
+Transferred to savings account num online,Transfer
+Salary payment from employer acct num,Salary
+Direct deposit salary online acct,Salary
+Suspicious foreign transaction txn id,Suspicious
+Large cash withdrawal txn payment,Suspicious
+Refund for cancelled order ref txn,Refund
+Account transfer initiated acct payment,Transfer
+Direct deposit salary acct txn,Salary
+Refund for cancelled order ref payment,Refund
+High-value transfer alert online txn,Suspicious
+Salary transferred txn online,Salary
+Large cash withdrawal online num,Suspicious
+Payroll credit payment txn,Salary
+Direct deposit salary acct id,Salary
+Monthly salary deposit txn payment,Salary
+Salary payment from employer acct num,Salary
+Suspicious foreign transaction id ref,Suspicious
+Salary payment from employer payment acct,Salary
+Multiple rapid transactions payment payment,Suspicious
+Bank-to-bank transfer payment txn,Transfer
+High-value transfer alert ref online,Suspicious
+Account transfer initiated txn online,Transfer
+Transferred to savings account num acct,Transfer
+Paid for restaurant id num,Purchase
+Salary payment from employer txn payment,Salary
+Suspicious foreign transaction acct payment,Suspicious
+Monthly salary deposit txn online,Salary
+Transferred to savings account acct num,Transfer
+Salary transferred id txn,Salary
+Direct deposit salary ref payment,Salary
+Suspicious foreign transaction ref payment,Suspicious
+Account transfer initiated num payment,Transfer
+High-value transfer alert acct ref,Suspicious
+Transferred to savings account online txn,Transfer
+Bought groceries ref online,Purchase
+Bank-to-bank transfer id num,Transfer
+Payroll credit num online,Salary
+Refund for cancelled order id num,Refund
+Paid for restaurant ref payment,Purchase
+Payment at Amazon txn payment,Purchase
+Payment at Amazon num num,Purchase
+Refund for cancelled order id acct,Refund
+Bought groceries ref acct,Purchase
+Online shopping payment id payment,Purchase
+Account transfer initiated num acct,Transfer
+Payment refunded num num,Refund
+Refund for cancelled order acct id,Refund
+Direct deposit salary ref ref,Salary
+Returned product payment txn txn,Refund
+Internal funds transfer payment num,Transfer
+Returned product payment payment num,Refund
+Refund from Amazon txn num,Refund
+Salary transferred txn ref,Salary
+Refund from Amazon online ref,Refund
+High-value transfer alert id id,Suspicious
+Direct deposit salary id id,Salary
+Transfer to John Doe id txn,Transfer
+Bought groceries online online,Purchase
+Direct deposit salary ref id,Salary
+Multiple rapid transactions payment acct,Suspicious
+Paid for restaurant num num,Purchase
+Internal funds transfer txn txn,Transfer
+Online shopping payment txn payment,Purchase
+Bought groceries ref txn,Purchase
+Multiple rapid transactions id ref,Suspicious
+Large cash withdrawal id payment,Suspicious
+Purchased electronics online acct,Purchase
+Large cash withdrawal acct payment,Suspicious
+Transferred to savings account id ref,Transfer
+Online shopping payment txn online,Purchase
+Purchased electronics num ref,Purchase
+Monthly salary deposit txn id,Salary
+Internal funds transfer num acct,Transfer
+High-value transfer alert payment payment,Suspicious
+Bank-to-bank transfer payment online,Transfer
+Paid for restaurant txn online,Purchase
+Transfer to John Doe id online,Transfer
+Payment refunded id txn,Refund
+Direct deposit salary ref num,Salary
+Salary transferred ref num,Salary
+High-value transfer alert ref num,Suspicious
+Direct deposit salary payment id,Salary
+High-value transfer alert payment payment,Suspicious
+Suspicious foreign transaction id id,Suspicious
+Salary transferred acct online,Salary
+Salary transferred online acct,Salary
+Refund for cancelled order online ref,Refund
+Direct deposit salary txn id,Salary
+Suspicious foreign transaction online ref,Suspicious
+Multiple rapid transactions payment online,Suspicious
+Salary payment from employer id online,Salary
+Returned product payment id online,Refund
+Internal funds transfer online acct,Transfer
+Internal funds transfer online payment,Transfer
+Payment at Amazon txn id,Purchase
+Purchased electronics id id,Purchase
+Payment refunded ref payment,Refund
+Unusual transfer to unknown account online payment,Suspicious
+Suspicious foreign transaction txn num,Suspicious
+Payment at Amazon payment payment,Purchase
+Paid for restaurant id txn,Purchase
+Purchased electronics payment num,Purchase
+Bank-to-bank transfer ref id,Transfer
+High-value transfer alert online acct,Suspicious
+Payment refunded online payment,Refund
+Bank-to-bank transfer payment num,Transfer
+Bought groceries payment num,Purchase
+Online shopping payment num txn,Purchase
+Account transfer initiated acct payment,Transfer
+Refund credited id num,Refund
+Purchased electronics online payment,Purchase
+Large cash withdrawal id ref,Suspicious
+Bank-to-bank transfer ref id,Transfer
+Large cash withdrawal txn payment,Suspicious
+Bank-to-bank transfer num num,Transfer
+Refund for cancelled order ref online,Refund
+Transfer to John Doe id online,Transfer
+Paid for restaurant txn payment,Purchase
+High-value transfer alert txn id,Suspicious
+Salary transferred ref txn,Salary
+Unusual transfer to unknown account id ref,Suspicious
+Online shopping payment acct ref,Purchase
+Paid for restaurant ref ref,Purchase
+Direct deposit salary txn num,Salary
+Transfer to John Doe acct ref,Transfer
+Unusual transfer to unknown account ref acct,Suspicious
+Transferred to savings account txn online,Transfer
+Transfer to John Doe txn num,Transfer
+Direct deposit salary num txn,Salary
+Transferred to savings account online ref,Transfer
+Bank-to-bank transfer payment acct,Transfer
+Bank-to-bank transfer acct acct,Transfer
+Returned product payment payment ref,Refund
+Transfer to John Doe ref payment,Transfer
+Payment at Amazon id num,Purchase
+Monthly salary deposit id ref,Salary
+Refund for cancelled order id acct,Refund
+Refund from Amazon ref acct,Refund
+Refund credited payment acct,Refund
+Returned product payment ref num,Refund
+Refund from Amazon online acct,Refund
+Internal funds transfer txn acct,Transfer
+Large cash withdrawal num txn,Suspicious
+Multiple rapid transactions num payment,Suspicious
+Paid for restaurant id online,Purchase
+Multiple rapid transactions ref acct,Suspicious
+Paid for restaurant acct acct,Purchase
+Large cash withdrawal payment acct,Suspicious
+Bought groceries payment payment,Purchase
+Transfer to John Doe online ref,Transfer
+Purchased electronics txn id,Purchase
+Paid for restaurant ref txn,Purchase
+Purchased electronics txn payment,Purchase
+Refund from Amazon ref ref,Refund
+Unusual transfer to unknown account payment acct,Suspicious
+Salary transferred num id,Salary
+Bank-to-bank transfer txn acct,Transfer
+Paid for restaurant ref acct,Purchase
+Returned product payment online ref,Refund
+Multiple rapid transactions num online,Suspicious
+Transfer to John Doe online ref,Transfer
+Monthly salary deposit ref ref,Salary
+Online shopping payment payment payment,Purchase
+Returned product payment online online,Refund
+Paid for restaurant id acct,Purchase
+Online shopping payment payment payment,Purchase
+Purchased electronics num txn,Purchase
+Salary transferred online num,Salary
+Monthly salary deposit id acct,Salary
+Refund credited num online,Refund
+Account transfer initiated payment ref,Transfer
+Online shopping payment ref online,Purchase
+Purchased electronics acct txn,Purchase
+Purchased electronics num acct,Purchase
+Payment refunded acct ref,Refund
+Internal funds transfer ref txn,Transfer
+Returned product payment acct online,Refund
+Refund from Amazon num acct,Refund
+Monthly salary deposit online acct,Salary
+Bought groceries txn online,Purchase
+Direct deposit salary txn payment,Salary
+Payroll credit num num,Salary
+Suspicious foreign transaction online num,Suspicious
+Transferred to savings account ref online,Transfer
+Large cash withdrawal acct ref,Suspicious
+Internal funds transfer online online,Transfer
+Unusual transfer to unknown account online online,Suspicious
+Payment refunded txn payment,Refund
+Payment refunded num id,Refund
+Online shopping payment txn payment,Purchase
+Transferred to savings account num ref,Transfer
+Transfer to John Doe online id,Transfer
+Refund from Amazon num payment,Refund
+Refund from Amazon txn online,Refund
+Transferred to savings account id online,Transfer
+Multiple rapid transactions num txn,Suspicious
+Bank-to-bank transfer payment txn,Transfer
+Bank-to-bank transfer num ref,Transfer
+Unusual transfer to unknown account ref txn,Suspicious
+Large cash withdrawal payment num,Suspicious
+Returned product payment ref payment,Refund
+Returned product payment online payment,Refund
+Salary payment from employer txn txn,Salary
+Online shopping payment num online,Purchase
+Internal funds transfer payment num,Transfer
+Refund from Amazon num payment,Refund
+Payroll credit txn txn,Salary
+Refund for cancelled order payment acct,Refund
+Refund credited ref online,Refund
+Payment at Amazon acct payment,Purchase
+Salary transferred acct id,Salary
+Suspicious foreign transaction payment ref,Suspicious
+Payroll credit ref ref,Salary
+Unusual transfer to unknown account online id,Suspicious
+Payment at Amazon ref payment,Purchase
+Multiple rapid transactions acct id,Suspicious
+Large cash withdrawal txn txn,Suspicious
+Suspicious foreign transaction num id,Suspicious
+Salary payment from employer ref payment,Salary
+Paid for restaurant online txn,Purchase
+Internal funds transfer txn ref,Transfer
+Large cash withdrawal id online,Suspicious
+Bought groceries txn payment,Purchase
+Direct deposit salary num ref,Salary
+Payment at Amazon id txn,Purchase
+Multiple rapid transactions ref num,Suspicious
+High-value transfer alert txn txn,Suspicious
+Unusual transfer to unknown account payment txn,Suspicious
+Monthly salary deposit txn online,Salary
+Purchased electronics acct acct,Purchase
+Transferred to savings account txn ref,Transfer
+Multiple rapid transactions num payment,Suspicious
+Purchased electronics id acct,Purchase
+Multiple rapid transactions id txn,Suspicious
+Transferred to savings account id txn,Transfer
+Transfer to John Doe payment payment,Transfer
+Refund from Amazon payment acct,Refund
+Refund from Amazon num id,Refund
+Paid for restaurant id payment,Purchase
+Paid for restaurant txn num,Purchase
+Salary payment from employer acct txn,Salary
+Bank-to-bank transfer id online,Transfer
+Refund credited online id,Refund
+Suspicious foreign transaction online acct,Suspicious
+Salary transferred ref acct,Salary
+Payment at Amazon num num,Purchase
+Direct deposit salary num txn,Salary
+Purchased electronics online txn,Purchase
+Refund from Amazon online ref,Refund
+Monthly salary deposit id txn,Salary
+Refund for cancelled order ref txn,Refund
+Paid for restaurant acct txn,Purchase
+Paid for restaurant txn acct,Purchase
+Salary payment from employer online acct,Salary
+Bought groceries num payment,Purchase
+Salary payment from employer txn num,Salary
+Bank-to-bank transfer payment acct,Transfer
+Transfer to John Doe acct txn,Transfer
+Paid for restaurant acct ref,Purchase
+Refund from Amazon payment payment,Refund
+Paid for restaurant online online,Purchase
+Payroll credit txn ref,Salary
+Large cash withdrawal acct ref,Suspicious
+Multiple rapid transactions online id,Suspicious
+Returned product payment id online,Refund
+Internal funds transfer ref payment,Transfer
+High-value transfer alert id id,Suspicious
+Salary payment from employer acct txn,Salary
+Purchased electronics id id,Purchase
+Internal funds transfer acct txn,Transfer
+Bought groceries txn online,Purchase
+Monthly salary deposit txn txn,Salary
+Refund from Amazon ref num,Refund
+Bought groceries txn acct,Purchase
+Large cash withdrawal online payment,Suspicious
+Bought groceries payment online,Purchase
+Transferred to savings account ref num,Transfer
+Purchased electronics payment txn,Purchase
+Refund from Amazon id txn,Refund
+Unusual transfer to unknown account id txn,Suspicious
+Refund for cancelled order ref num,Refund
+Large cash withdrawal payment payment,Suspicious
+Suspicious foreign transaction online acct,Suspicious
+Online shopping payment payment online,Purchase
+Payment at Amazon num online,Purchase
+Direct deposit salary txn acct,Salary
+Purchased electronics txn online,Purchase
+Bank-to-bank transfer online txn,Transfer
+Payroll credit txn online,Salary
+Salary transferred ref num,Salary
+Direct deposit salary num payment,Salary
+Payroll credit online id,Salary
+Purchased electronics id payment,Purchase
+Online shopping payment num acct,Purchase
+Internal funds transfer ref online,Transfer
+Direct deposit salary txn num,Salary
+Bank-to-bank transfer online online,Transfer
+Bought groceries acct acct,Purchase
+Refund for cancelled order acct payment,Refund
+Transferred to savings account acct payment,Transfer
+Multiple rapid transactions acct ref,Suspicious
+Multiple rapid transactions id num,Suspicious
+Internal funds transfer online id,Transfer
+Payment at Amazon payment txn,Purchase
+Transfer to John Doe id num,Transfer
+Transfer to John Doe online id,Transfer
+Suspicious foreign transaction num payment,Suspicious
+Online shopping payment acct num,Purchase
+Refund for cancelled order id online,Refund
+Online shopping payment ref online,Purchase
+Salary transferred num acct,Salary
+Account transfer initiated acct num,Transfer
+High-value transfer alert txn txn,Suspicious
+Paid for restaurant payment payment,Purchase
+Suspicious foreign transaction payment payment,Suspicious
+Paid for restaurant id txn,Purchase
+Unusual transfer to unknown account id num,Suspicious
+Refund for cancelled order online acct,Refund
+Monthly salary deposit acct ref,Salary
+Transferred to savings account id payment,Transfer
+Bought groceries txn id,Purchase
+Paid for restaurant num txn,Purchase
+Payroll credit online num,Salary
+High-value transfer alert num acct,Suspicious
+Paid for restaurant id ref,Purchase
+Multiple rapid transactions num online,Suspicious
+Bought groceries online txn,Purchase
+Salary transferred txn ref,Salary
+Payment refunded acct txn,Refund
+High-value transfer alert num online,Suspicious
+Account transfer initiated online online,Transfer
+Multiple rapid transactions payment num,Suspicious
+Transfer to John Doe acct payment,Transfer
+Bought groceries ref online,Purchase
+Refund credited txn acct,Refund
+Purchased electronics payment acct,Purchase
+Payment refunded payment id,Refund
+Multiple rapid transactions txn num,Suspicious
+Payment refunded id id,Refund
+Multiple rapid transactions acct ref,Suspicious
+High-value transfer alert ref num,Suspicious
+Salary payment from employer txn id,Salary
+Refund from Amazon acct num,Refund
+High-value transfer alert txn online,Suspicious
+Purchased electronics txn acct,Purchase
+Suspicious foreign transaction ref ref,Suspicious
+Refund from Amazon payment num,Refund
+Direct deposit salary online online,Salary
+Refund from Amazon ref online,Refund
+Purchased electronics online id,Purchase
+Payment refunded online txn,Refund
+Payment at Amazon id acct,Purchase
+Account transfer initiated acct payment,Transfer
+Purchased electronics online txn,Purchase
+Purchased electronics ref acct,Purchase
+Large cash withdrawal acct id,Suspicious
+Bought groceries payment payment,Purchase
+Refund for cancelled order online txn,Refund
+Payment at Amazon id online,Purchase
+Large cash withdrawal id id,Suspicious
+Multiple rapid transactions num online,Suspicious
+Suspicious foreign transaction online ref,Suspicious
+Returned product payment payment ref,Refund
+Monthly salary deposit num txn,Salary
+Transferred to savings account txn online,Transfer
+Refund credited num id,Refund
+Unusual transfer to unknown account num num,Suspicious
+Payroll credit txn payment,Salary
+Purchased electronics ref online,Purchase
+High-value transfer alert payment acct,Suspicious
+Account transfer initiated online id,Transfer
+Salary transferred online acct,Salary
+Payment at Amazon payment txn,Purchase
+Paid for restaurant acct payment,Purchase
+Refund for cancelled order online txn,Refund
+Payment refunded online payment,Refund
+Salary transferred num acct,Salary
+Multiple rapid transactions id acct,Suspicious
+High-value transfer alert acct txn,Suspicious
+Monthly salary deposit id acct,Salary
+Salary payment from employer txn id,Salary
+Suspicious foreign transaction num ref,Suspicious
+Unusual transfer to unknown account acct id,Suspicious
+Internal funds transfer id ref,Transfer
+Returned product payment ref online,Refund
+Unusual transfer to unknown account id acct,Suspicious
+Salary transferred num acct,Salary
+Paid for restaurant id num,Purchase
+Direct deposit salary num id,Salary
+Payment refunded num txn,Refund
+Payroll credit acct id,Salary
+Online shopping payment online num,Purchase
+Refund for cancelled order num id,Refund
+Paid for restaurant acct id,Purchase
+Payment refunded ref txn,Refund
+Bought groceries ref num,Purchase
+Monthly salary deposit payment id,Salary
+Transferred to savings account payment ref,Transfer
+Internal funds transfer id acct,Transfer
+Online shopping payment online id,Purchase
+Bought groceries id online,Purchase
+Bought groceries acct payment,Purchase
+Purchased electronics payment online,Purchase
+Bank-to-bank transfer num txn,Transfer
+Transfer to John Doe ref ref,Transfer
+Payroll credit num online,Salary
+Purchased electronics num ref,Purchase
+Bought groceries id num,Purchase
+Monthly salary deposit txn acct,Salary
+Internal funds transfer num id,Transfer
+Returned product payment online ref,Refund
+Payroll credit acct num,Salary
+Multiple rapid transactions id online,Suspicious
+Refund for cancelled order num online,Refund
+Payroll credit num ref,Salary
+Monthly salary deposit payment ref,Salary
+Bought groceries acct id,Purchase
+Payment at Amazon id txn,Purchase
+Paid for restaurant ref online,Purchase
+Multiple rapid transactions txn acct,Suspicious
+Unusual transfer to unknown account id payment,Suspicious
+Unusual transfer to unknown account id ref,Suspicious
+Suspicious foreign transaction online id,Suspicious
+Payment at Amazon num id,Purchase
+Multiple rapid transactions txn num,Suspicious
+Refund for cancelled order acct acct,Refund
+Purchased electronics payment num,Purchase
+Monthly salary deposit num ref,Salary
+Salary payment from employer txn num,Salary
+Suspicious foreign transaction num ref,Suspicious
+Account transfer initiated ref acct,Transfer
+Internal funds transfer acct txn,Transfer
+Paid for restaurant txn ref,Purchase
+Returned product payment num payment,Refund
+Payment at Amazon num id,Purchase
+Refund credited online id,Refund
+Direct deposit salary acct acct,Salary
+Bank-to-bank transfer id txn,Transfer
+Refund credited num online,Refund
+Returned product payment payment online,Refund
+Direct deposit salary ref payment,Salary
+High-value transfer alert acct id,Suspicious
+Returned product payment payment txn,Refund
+Salary payment from employer payment txn,Salary
+Large cash withdrawal acct num,Suspicious
+Unusual transfer to unknown account acct txn,Suspicious
+Refund for cancelled order acct id,Refund
+Payroll credit txn txn,Salary
+Returned product payment online payment,Refund
+Account transfer initiated txn id,Transfer
+Salary payment from employer num online,Salary
+Monthly salary deposit payment payment,Salary
+Salary transferred txn num,Salary
+Refund for cancelled order online payment,Refund
+Salary payment from employer ref id,Salary
+Payment refunded id online,Refund
+Returned product payment online num,Refund
+Transferred to savings account id online,Transfer
+Payment refunded ref payment,Refund
+Payment refunded payment acct,Refund
+High-value transfer alert num online,Suspicious
+Suspicious foreign transaction id payment,Suspicious
+Purchased electronics txn online,Purchase
+Bank-to-bank transfer num online,Transfer
+Transfer to John Doe acct ref,Transfer
+Bank-to-bank transfer ref payment,Transfer
+Unusual transfer to unknown account txn num,Suspicious
+Multiple rapid transactions num ref,Suspicious
+Large cash withdrawal ref txn,Suspicious
+Bought groceries acct id,Purchase
+Payment refunded id num,Refund
+Refund credited payment acct,Refund
+Salary transferred txn ref,Salary
+Returned product payment num txn,Refund
+Suspicious foreign transaction payment txn,Suspicious
+Salary payment from employer acct num,Salary
+Unusual transfer to unknown account id txn,Suspicious
+Purchased electronics acct acct,Purchase
+Bought groceries payment acct,Purchase
+Payment at Amazon online online,Purchase
+Direct deposit salary txn payment,Salary
+Bought groceries ref num,Purchase
+High-value transfer alert id ref,Suspicious
+Account transfer initiated ref online,Transfer
+Refund from Amazon online acct,Refund
+Payment refunded num txn,Refund
+Refund for cancelled order online num,Refund
+Suspicious foreign transaction ref id,Suspicious
+Payment refunded num payment,Refund
+Multiple rapid transactions online num,Suspicious
+Bank-to-bank transfer acct id,Transfer
+Refund for cancelled order online payment,Refund
+Suspicious foreign transaction txn ref,Suspicious
+Internal funds transfer id txn,Transfer
+Payment refunded ref acct,Refund
+Payroll credit acct num,Salary
+Payment at Amazon acct num,Purchase
+Direct deposit salary acct acct,Salary
+Refund credited txn txn,Refund
+Purchased electronics num acct,Purchase
+Payment refunded online payment,Refund
+Suspicious foreign transaction payment payment,Suspicious
+Direct deposit salary id num,Salary
+Large cash withdrawal num payment,Suspicious
+Salary transferred online payment,Salary
+Internal funds transfer id online,Transfer
+Large cash withdrawal online id,Suspicious
+Multiple rapid transactions online id,Suspicious
+Purchased electronics txn acct,Purchase
+Paid for restaurant ref txn,Purchase
+Internal funds transfer txn online,Transfer
+Returned product payment id acct,Refund
+Bought groceries acct online,Purchase
+Monthly salary deposit payment acct,Salary
+Transfer to John Doe online ref,Transfer
+Monthly salary deposit txn txn,Salary
+Refund for cancelled order txn online,Refund
+Internal funds transfer ref id,Transfer
+Account transfer initiated num online,Transfer
+Direct deposit salary ref ref,Salary
+Transferred to savings account acct id,Transfer
+Internal funds transfer ref acct,Transfer
+Purchased electronics ref ref,Purchase
+Payroll credit acct ref,Salary
+Monthly salary deposit payment id,Salary
+Bought groceries online payment,Purchase
+Direct deposit salary online id,Salary
+High-value transfer alert ref online,Suspicious
+Account transfer initiated id payment,Transfer
+Payroll credit acct payment,Salary
+Large cash withdrawal online txn,Suspicious
+Refund for cancelled order num online,Refund
+Large cash withdrawal payment online,Suspicious
+Refund from Amazon txn id,Refund
+Salary transferred acct num,Salary
+Direct deposit salary txn online,Salary
+Salary transferred ref online,Salary
+Large cash withdrawal txn num,Suspicious
+High-value transfer alert online online,Suspicious
+Internal funds transfer payment online,Transfer
+Refund from Amazon acct acct,Refund
+Monthly salary deposit txn id,Salary
+Direct deposit salary txn acct,Salary
+Internal funds transfer num acct,Transfer
+Refund for cancelled order num online,Refund
+Payment at Amazon id num,Purchase
+Salary payment from employer id acct,Salary
+Returned product payment ref id,Refund
+Monthly salary deposit txn payment,Salary
+Online shopping payment ref online,Purchase
+Suspicious foreign transaction acct acct,Suspicious
+Purchased electronics txn acct,Purchase
+Refund from Amazon online acct,Refund
+Monthly salary deposit num payment,Salary
+Suspicious foreign transaction ref online,Suspicious
+High-value transfer alert payment num,Suspicious
+Large cash withdrawal txn online,Suspicious
+Returned product payment id num,Refund
+High-value transfer alert id payment,Suspicious
+Refund for cancelled order txn num,Refund
+Payment refunded online ref,Refund
+Refund credited num online,Refund
+High-value transfer alert acct ref,Suspicious
+Payroll credit ref online,Salary
+Bank-to-bank transfer id ref,Transfer
+Refund from Amazon payment num,Refund
+Account transfer initiated num txn,Transfer
+High-value transfer alert online payment,Suspicious
+Account transfer initiated txn txn,Transfer
+Payment refunded acct payment,Refund
+Bank-to-bank transfer online txn,Transfer
+Payment at Amazon txn acct,Purchase
+Suspicious foreign transaction id txn,Suspicious
+High-value transfer alert acct id,Suspicious
+Multiple rapid transactions acct ref,Suspicious
+Purchased electronics num txn,Purchase
+Payment refunded acct id,Refund
+Refund credited num num,Refund
+Large cash withdrawal ref num,Suspicious
+Large cash withdrawal acct ref,Suspicious
+Bank-to-bank transfer id payment,Transfer
+Payroll credit online online,Salary
+Payment refunded txn online,Refund
+Payment refunded txn txn,Refund
+Multiple rapid transactions ref ref,Suspicious
+Purchased electronics online payment,Purchase
+High-value transfer alert num payment,Suspicious
+Monthly salary deposit id ref,Salary
+Transferred to savings account acct payment,Transfer
+Unusual transfer to unknown account acct txn,Suspicious
+Salary transferred acct online,Salary
+Direct deposit salary payment online,Salary
+Returned product payment payment ref,Refund
+Unusual transfer to unknown account num ref,Suspicious
+Payment at Amazon id payment,Purchase
+Account transfer initiated online id,Transfer
+Returned product payment payment txn,Refund
+Large cash withdrawal txn num,Suspicious
+Returned product payment ref num,Refund
+Paid for restaurant online online,Purchase
+Bank-to-bank transfer num acct,Transfer
+Multiple rapid transactions id acct,Suspicious
+Refund credited num ref,Refund
+Account transfer initiated payment payment,Transfer
+Account transfer initiated online txn,Transfer
+Suspicious foreign transaction num txn,Suspicious
+Internal funds transfer ref payment,Transfer
+Refund for cancelled order acct payment,Refund
+Account transfer initiated payment acct,Transfer
+Bought groceries txn acct,Purchase
+Refund for cancelled order num online,Refund
+Online shopping payment txn payment,Purchase
+Salary transferred id txn,Salary
+Direct deposit salary acct online,Salary
+Payment at Amazon online payment,Purchase
+Bought groceries id acct,Purchase
+Salary transferred payment online,Salary
+Payment at Amazon ref acct,Purchase
+Suspicious foreign transaction payment id,Suspicious
+Salary payment from employer acct acct,Salary
+Transfer to John Doe num num,Transfer
+Purchased electronics txn txn,Purchase
+Payment refunded num num,Refund
+Unusual transfer to unknown account id payment,Suspicious
+Transferred to savings account num id,Transfer
+Payment refunded id payment,Refund
+Payroll credit acct txn,Salary
+Refund credited ref acct,Refund
+Payroll credit id txn,Salary
+Returned product payment payment acct,Refund
+Payroll credit id id,Salary
+Internal funds transfer ref num,Transfer
+Monthly salary deposit ref id,Salary
+Direct deposit salary online online,Salary
+Refund from Amazon id payment,Refund
+Large cash withdrawal payment num,Suspicious
+Internal funds transfer num online,Transfer
+Internal funds transfer acct ref,Transfer
+Returned product payment acct txn,Refund
+Bank-to-bank transfer payment txn,Transfer
+Purchased electronics payment ref,Purchase
+Refund credited payment id,Refund
+Salary transferred payment id,Salary
+High-value transfer alert id id,Suspicious
+Online shopping payment ref ref,Purchase
+Payroll credit txn acct,Salary
+Purchased electronics txn payment,Purchase
+Transfer to John Doe payment payment,Transfer
+Bought groceries acct ref,Purchase
+Transferred to savings account acct ref,Transfer
+Bought groceries id id,Purchase
+Payroll credit online ref,Salary
+Payment at Amazon id payment,Purchase
+Salary payment from employer id payment,Salary
+Bought groceries txn online,Purchase
+Payment at Amazon online ref,Purchase
+Paid for restaurant id txn,Purchase
+Transferred to savings account ref payment,Transfer
+Unusual transfer to unknown account num payment,Suspicious
+Bank-to-bank transfer payment ref,Transfer
+High-value transfer alert online txn,Suspicious
+Paid for restaurant ref acct,Purchase
+Refund for cancelled order num online,Refund
+Returned product payment online txn,Refund
+Bought groceries num num,Purchase
+Refund credited num num,Refund
+Suspicious foreign transaction online acct,Suspicious
+Refund credited payment online,Refund
+Transferred to savings account acct acct,Transfer
+Large cash withdrawal ref num,Suspicious
+Suspicious foreign transaction payment acct,Suspicious
+Refund credited payment ref,Refund
+Payroll credit num acct,Salary
+Transferred to savings account txn ref,Transfer
+Monthly salary deposit acct txn,Salary
+Refund credited txn ref,Refund
+Purchased electronics online payment,Purchase
+Salary payment from employer num txn,Salary
+Refund credited id online,Refund
+Payment at Amazon acct num,Purchase
+Internal funds transfer ref txn,Transfer
+Transferred to savings account num online,Transfer
+Payment refunded id num,Refund
+Payment refunded payment id,Refund
+Returned product payment id num,Refund
+High-value transfer alert num acct,Suspicious
+Refund from Amazon txn txn,Refund
+Account transfer initiated id acct,Transfer
+Monthly salary deposit num online,Salary
+Transfer to John Doe num acct,Transfer
+Purchased electronics ref online,Purchase
+Transferred to savings account online acct,Transfer
+Paid for restaurant online txn,Purchase
+Transfer to John Doe acct id,Transfer
+Bank-to-bank transfer num payment,Transfer
+Bought groceries id payment,Purchase
+Multiple rapid transactions num online,Suspicious
+Bought groceries online num,Purchase
+Refund credited ref ref,Refund
+Transferred to savings account txn payment,Transfer
+Purchased electronics num id,Purchase
+Payroll credit acct num,Salary
+Direct deposit salary ref online,Salary
+Account transfer initiated online num,Transfer
+Bought groceries payment id,Purchase
+Online shopping payment num num,Purchase
+Refund for cancelled order online acct,Refund
+Online shopping payment num ref,Purchase
+Paid for restaurant num payment,Purchase
+Salary payment from employer ref ref,Salary
+High-value transfer alert num id,Suspicious
+Payment refunded id num,Refund
+Bank-to-bank transfer ref txn,Transfer
+Online shopping payment online payment,Purchase
+Unusual transfer to unknown account acct acct,Suspicious
+High-value transfer alert ref online,Suspicious
+Payroll credit payment acct,Salary
+Account transfer initiated acct num,Transfer
+Unusual transfer to unknown account acct id,Suspicious
+Payment refunded id online,Refund
+Monthly salary deposit ref id,Salary
+Purchased electronics id acct,Purchase
+Monthly salary deposit payment acct,Salary
+Internal funds transfer acct id,Transfer
+Multiple rapid transactions num txn,Suspicious
+Bank-to-bank transfer txn id,Transfer
+Suspicious foreign transaction ref online,Suspicious
+Refund from Amazon ref payment,Refund
+Payment refunded ref txn,Refund
+Multiple rapid transactions online txn,Suspicious
+Internal funds transfer id txn,Transfer
+Multiple rapid transactions txn payment,Suspicious
+Direct deposit salary acct id,Salary
+Payment at Amazon id num,Purchase
+Bought groceries id txn,Purchase
+Payment refunded num id,Refund
+Paid for restaurant payment payment,Purchase
+Large cash withdrawal ref num,Suspicious
+Transferred to savings account online num,Transfer
+Bank-to-bank transfer id txn,Transfer
+High-value transfer alert payment online,Suspicious
+Bought groceries num txn,Purchase
+Monthly salary deposit payment payment,Salary
+Transferred to savings account online payment,Transfer
+Online shopping payment acct id,Purchase
+Online shopping payment id online,Purchase
+Monthly salary deposit txn txn,Salary
+Transfer to John Doe ref ref,Transfer
+Refund credited payment ref,Refund
+Payroll credit payment acct,Salary
+Large cash withdrawal ref ref,Suspicious
+Online shopping payment ref num,Purchase
+Internal funds transfer id payment,Transfer
+Salary payment from employer online acct,Salary
+Payment at Amazon num ref,Purchase
+Bought groceries ref id,Purchase
+Bought groceries online ref,Purchase
+Large cash withdrawal payment id,Suspicious
+Salary payment from employer id num,Salary
+Unusual transfer to unknown account ref txn,Suspicious
+Transfer to John Doe acct txn,Transfer
+Account transfer initiated txn id,Transfer
+Salary transferred id payment,Salary
+Payroll credit acct payment,Salary
+Online shopping payment payment txn,Purchase
+Transferred to savings account online txn,Transfer
+Payment at Amazon txn id,Purchase
+Internal funds transfer txn ref,Transfer
+Online shopping payment acct txn,Purchase
+Bank-to-bank transfer ref online,Transfer
+Bank-to-bank transfer payment ref,Transfer
+Multiple rapid transactions id txn,Suspicious
+Refund for cancelled order online num,Refund
+High-value transfer alert online txn,Suspicious
+Bank-to-bank transfer online payment,Transfer
+Monthly salary deposit ref txn,Salary
+Refund credited num num,Refund
+Payment refunded num txn,Refund
+Bought groceries id acct,Purchase
+Bought groceries id txn,Purchase
+Monthly salary deposit acct txn,Salary
+Direct deposit salary online id,Salary
+Salary payment from employer payment online,Salary
+Payment at Amazon payment id,Purchase
+Bank-to-bank transfer txn txn,Transfer
+Large cash withdrawal payment num,Suspicious
+Refund from Amazon num payment,Refund
+Paid for restaurant acct online,Purchase
+Suspicious foreign transaction acct acct,Suspicious
+Refund from Amazon ref txn,Refund
+Account transfer initiated payment txn,Transfer
+Unusual transfer to unknown account ref txn,Suspicious
+Refund from Amazon id ref,Refund
+Bank-to-bank transfer num id,Transfer
+Payment at Amazon online num,Purchase
+Monthly salary deposit payment num,Salary
+Bought groceries num id,Purchase
+Paid for restaurant num txn,Purchase
+Payment refunded num id,Refund
+Online shopping payment ref txn,Purchase
+Transferred to savings account payment txn,Transfer
+Internal funds transfer id ref,Transfer
+Paid for restaurant online online,Purchase
+Bank-to-bank transfer num txn,Transfer
+Online shopping payment id id,Purchase
+Refund for cancelled order num acct,Refund
+Account transfer initiated acct online,Transfer
+Payment refunded acct payment,Refund
+Bought groceries acct payment,Purchase
+Purchased electronics payment txn,Purchase
+High-value transfer alert ref acct,Suspicious
+Bank-to-bank transfer payment payment,Transfer
+Unusual transfer to unknown account payment payment,Suspicious
+Multiple rapid transactions acct online,Suspicious
+Suspicious foreign transaction acct num,Suspicious
+Paid for restaurant online id,Purchase
+Internal funds transfer payment payment,Transfer
+Salary transferred txn txn,Salary
+Account transfer initiated online acct,Transfer
+Online shopping payment txn acct,Purchase
+Transferred to savings account num txn,Transfer
+Payroll credit num txn,Salary
+Online shopping payment ref acct,Purchase
+Refund credited num payment,Refund
+Refund for cancelled order online payment,Refund
+Account transfer initiated online num,Transfer
+Transfer to John Doe payment num,Transfer
+Purchased electronics payment acct,Purchase
+Purchased electronics id payment,Purchase
+Unusual transfer to unknown account id payment,Suspicious
+Purchased electronics acct ref,Purchase
+Refund from Amazon num id,Refund
+Salary payment from employer acct ref,Salary
+Account transfer initiated txn online,Transfer
+Payment at Amazon online payment,Purchase
+Account transfer initiated online ref,Transfer
+Suspicious foreign transaction payment acct,Suspicious
+Refund credited num online,Refund
+Purchased electronics txn id,Purchase
+Payment refunded num num,Refund
+Bank-to-bank transfer txn online,Transfer
+Salary transferred id ref,Salary
+Payment at Amazon online acct,Purchase
+Salary payment from employer id ref,Salary
+Direct deposit salary txn ref,Salary
+Purchased electronics num acct,Purchase
+Bought groceries txn acct,Purchase
+Multiple rapid transactions id ref,Suspicious
+Unusual transfer to unknown account acct payment,Suspicious
+Monthly salary deposit online num,Salary
+Unusual transfer to unknown account num txn,Suspicious
+Bank-to-bank transfer ref payment,Transfer
+Purchased electronics id txn,Purchase
+Direct deposit salary num payment,Salary
+Bank-to-bank transfer acct txn,Transfer
+Purchased electronics num txn,Purchase
+Refund from Amazon num payment,Refund
+Salary transferred num txn,Salary
+Direct deposit salary id payment,Salary
+Bought groceries txn acct,Purchase
+Bought groceries payment ref,Purchase
+Purchased electronics acct acct,Purchase
+Internal funds transfer online acct,Transfer
+Payroll credit num num,Salary
+Refund for cancelled order num id,Refund
+Suspicious foreign transaction acct ref,Suspicious
+Payment refunded acct online,Refund
+Transferred to savings account id ref,Transfer
+Salary transferred num id,Salary
+Account transfer initiated ref num,Transfer
+High-value transfer alert num txn,Suspicious
+Refund from Amazon online payment,Refund
+Unusual transfer to unknown account txn online,Suspicious
+High-value transfer alert payment num,Suspicious
+Refund credited txn id,Refund
+Bank-to-bank transfer num payment,Transfer
+Purchased electronics txn txn,Purchase
+Account transfer initiated txn id,Transfer
+Suspicious foreign transaction txn num,Suspicious
+Returned product payment num num,Refund
+Large cash withdrawal id acct,Suspicious
+Salary transferred num online,Salary
+Payment refunded online online,Refund
+Online shopping payment ref id,Purchase
+Salary transferred online payment,Salary
+Refund credited num payment,Refund
+Transfer to John Doe id ref,Transfer
+Payroll credit num acct,Salary
+Online shopping payment payment online,Purchase
+Account transfer initiated ref txn,Transfer
+Direct deposit salary id online,Salary
+Bought groceries online payment,Purchase
+Transfer to John Doe online ref,Transfer
+Unusual transfer to unknown account num payment,Suspicious
+Suspicious foreign transaction payment num,Suspicious
+High-value transfer alert id id,Suspicious
+Internal funds transfer online acct,Transfer
+Salary transferred payment acct,Salary
+Payment refunded num payment,Refund
+Unusual transfer to unknown account txn num,Suspicious
+Salary transferred payment txn,Salary
+Returned product payment num id,Refund
+Returned product payment online num,Refund
+Refund credited online num,Refund
+Paid for restaurant payment txn,Purchase
+Direct deposit salary online num,Salary
+Transfer to John Doe acct online,Transfer
+Purchased electronics acct online,Purchase
+Returned product payment payment num,Refund
+Payment refunded payment online,Refund
+Payment refunded txn online,Refund
+Refund credited acct id,Refund
+Suspicious foreign transaction num txn,Suspicious
+Transfer to John Doe online id,Transfer
+Paid for restaurant ref num,Purchase
+Purchased electronics txn id,Purchase
+Payment refunded acct payment,Refund
+Bank-to-bank transfer num id,Transfer
+Suspicious foreign transaction ref acct,Suspicious
+Payment at Amazon txn online,Purchase
+Payroll credit txn txn,Salary
+Suspicious foreign transaction payment id,Suspicious
+Internal funds transfer id txn,Transfer
+Refund for cancelled order online acct,Refund
+Payment at Amazon num ref,Purchase
+High-value transfer alert txn acct,Suspicious
+Suspicious foreign transaction ref online,Suspicious
+Returned product payment acct num,Refund
+Suspicious foreign transaction online payment,Suspicious
+Account transfer initiated ref online,Transfer
+Payment refunded online txn,Refund
+High-value transfer alert txn num,Suspicious
+Unusual transfer to unknown account ref payment,Suspicious
+Transfer to John Doe txn acct,Transfer
+Monthly salary deposit id acct,Salary
+Bank-to-bank transfer num txn,Transfer
+Refund for cancelled order online payment,Refund
+Suspicious foreign transaction acct online,Suspicious
+Transfer to John Doe txn ref,Transfer
+Refund credited id num,Refund
+High-value transfer alert id online,Suspicious
+Refund credited online online,Refund
+Transfer to John Doe acct num,Transfer
+Refund credited txn id,Refund
+Multiple rapid transactions txn txn,Suspicious
+Unusual transfer to unknown account id id,Suspicious
+Account transfer initiated ref ref,Transfer
+Suspicious foreign transaction payment acct,Suspicious
+Monthly salary deposit ref ref,Salary
+Salary payment from employer num num,Salary
+Online shopping payment id online,Purchase
+Unusual transfer to unknown account ref ref,Suspicious
+Salary transferred txn payment,Salary
+Direct deposit salary online online,Salary
+Transfer to John Doe ref online,Transfer
+Refund credited ref txn,Refund
+Multiple rapid transactions txn txn,Suspicious
+Payroll credit acct txn,Salary
+Bank-to-bank transfer num id,Transfer
+Purchased electronics id ref,Purchase
+Payment refunded payment payment,Refund
+Salary transferred online payment,Salary
+Paid for restaurant payment ref,Purchase
+Direct deposit salary acct id,Salary
+Payroll credit num payment,Salary
+Large cash withdrawal online txn,Suspicious
+Transferred to savings account payment payment,Transfer
+Online shopping payment num ref,Purchase
+Account transfer initiated online id,Transfer
+Salary payment from employer payment txn,Salary
+Unusual transfer to unknown account id ref,Suspicious
+Large cash withdrawal ref id,Suspicious
+Account transfer initiated id num,Transfer
+Purchased electronics ref online,Purchase
+Internal funds transfer online ref,Transfer
+Refund from Amazon online online,Refund
+Online shopping payment txn txn,Purchase
+Bank-to-bank transfer payment online,Transfer
+Payment refunded num num,Refund
+Payment refunded num payment,Refund
+Direct deposit salary acct num,Salary
+Bank-to-bank transfer online payment,Transfer
+Transferred to savings account online acct,Transfer
+Refund credited num payment,Refund
+Refund credited ref online,Refund
+Refund for cancelled order acct num,Refund
+Payment at Amazon acct num,Purchase
+Salary payment from employer acct num,Salary
+Refund from Amazon txn txn,Refund
+Purchased electronics num txn,Purchase
+Paid for restaurant txn ref,Purchase
+Multiple rapid transactions txn txn,Suspicious
+Suspicious foreign transaction payment txn,Suspicious
+Refund from Amazon txn ref,Refund
+Transfer to John Doe payment online,Transfer
+Bought groceries txn num,Purchase
+Multiple rapid transactions acct online,Suspicious
+Transferred to savings account payment ref,Transfer
+Purchased electronics ref ref,Purchase
+High-value transfer alert acct num,Suspicious
+Multiple rapid transactions online num,Suspicious
+Paid for restaurant payment num,Purchase
+High-value transfer alert online online,Suspicious
+Payroll credit txn payment,Salary
+Unusual transfer to unknown account txn id,Suspicious
+Purchased electronics id ref,Purchase
+Payment at Amazon payment payment,Purchase
+Purchased electronics payment num,Purchase
+Suspicious foreign transaction ref acct,Suspicious
+Suspicious foreign transaction txn id,Suspicious
+Purchased electronics id txn,Purchase
+Payment refunded txn ref,Refund
+Salary payment from employer num acct,Salary
+Paid for restaurant txn id,Purchase
+Refund from Amazon id acct,Refund
+Transferred to savings account ref num,Transfer
+Transferred to savings account online online,Transfer
+Account transfer initiated num txn,Transfer
+Online shopping payment payment txn,Purchase
+High-value transfer alert txn txn,Suspicious
+Bank-to-bank transfer online id,Transfer
+Internal funds transfer num ref,Transfer
+Payment at Amazon acct id,Purchase
+Multiple rapid transactions num id,Suspicious
+Online shopping payment ref online,Purchase
+Transfer to John Doe num payment,Transfer
+Transferred to savings account num txn,Transfer
+Refund credited id txn,Refund
+Payroll credit num online,Salary
+Refund for cancelled order num txn,Refund
+Payroll credit ref ref,Salary
+Large cash withdrawal ref ref,Suspicious
+Bank-to-bank transfer num ref,Transfer
+Online shopping payment online online,Purchase
+Unusual transfer to unknown account txn ref,Suspicious
+Returned product payment id acct,Refund
+Refund credited online online,Refund
+Transfer to John Doe txn num,Transfer
+Account transfer initiated num acct,Transfer
+Refund from Amazon online payment,Refund
+Internal funds transfer acct num,Transfer
+Salary payment from employer id id,Salary
+Multiple rapid transactions acct online,Suspicious
+Large cash withdrawal acct acct,Suspicious
+Salary payment from employer num acct,Salary
+Monthly salary deposit acct id,Salary
+Returned product payment payment id,Refund
+Transferred to savings account online num,Transfer
+Payment refunded acct online,Refund
+Payroll credit acct online,Salary
+Large cash withdrawal id id,Suspicious
+Online shopping payment txn ref,Purchase
+Multiple rapid transactions num online,Suspicious
+High-value transfer alert payment txn,Suspicious
+Internal funds transfer payment online,Transfer
+Online shopping payment payment online,Purchase
+Payment at Amazon acct payment,Purchase
+Purchased electronics num ref,Purchase
+Paid for restaurant ref ref,Purchase
+Suspicious foreign transaction id payment,Suspicious
+Direct deposit salary payment txn,Salary
+Paid for restaurant payment ref,Purchase
+Multiple rapid transactions payment txn,Suspicious
+Payroll credit id acct,Salary
+Monthly salary deposit id payment,Salary
+Paid for restaurant online txn,Purchase
+Direct deposit salary ref online,Salary
+Online shopping payment id txn,Purchase
+Bought groceries txn num,Purchase
+Payroll credit payment id,Salary
+Refund credited online txn,Refund
+Account transfer initiated acct txn,Transfer
+Monthly salary deposit num txn,Salary
+Salary transferred ref id,Salary
+Salary payment from employer acct ref,Salary
+Transferred to savings account id id,Transfer
+Payroll credit txn online,Salary
+Transferred to savings account ref online,Transfer
+Multiple rapid transactions acct acct,Suspicious
+Salary payment from employer id acct,Salary
+Suspicious foreign transaction payment online,Suspicious
+Salary transferred online id,Salary
+Transfer to John Doe payment num,Transfer
+Returned product payment ref id,Refund
+Payment at Amazon txn id,Purchase
+Purchased electronics id online,Purchase
+Paid for restaurant id id,Purchase
+Online shopping payment acct id,Purchase
+Suspicious foreign transaction id num,Suspicious
+Purchased electronics id payment,Purchase
+Refund credited online acct,Refund
+Unusual transfer to unknown account txn ref,Suspicious
+Salary payment from employer ref num,Salary
+Monthly salary deposit ref payment,Salary
+Payroll credit num payment,Salary
+Refund from Amazon num txn,Refund
+Internal funds transfer payment id,Transfer
+Returned product payment acct id,Refund
+Unusual transfer to unknown account num online,Suspicious
+Transfer to John Doe id ref,Transfer
+Refund credited payment id,Refund
+Direct deposit salary num num,Salary
+Account transfer initiated num acct,Transfer
+Suspicious foreign transaction num ref,Suspicious
+Bought groceries online online,Purchase
+Internal funds transfer online acct,Transfer
+Refund for cancelled order payment payment,Refund
+Multiple rapid transactions num acct,Suspicious
+Returned product payment id num,Refund
+Salary transferred acct id,Salary
+Monthly salary deposit num id,Salary
+Large cash withdrawal num payment,Suspicious
+High-value transfer alert num num,Suspicious
+Bank-to-bank transfer acct acct,Transfer
+Bank-to-bank transfer txn ref,Transfer
+Transferred to savings account acct id,Transfer
+Salary payment from employer payment num,Salary
+Transfer to John Doe acct txn,Transfer
+High-value transfer alert num ref,Suspicious
+Salary transferred acct num,Salary
+Returned product payment num acct,Refund
+Returned product payment acct txn,Refund
+Returned product payment id num,Refund
+Purchased electronics id txn,Purchase
+Unusual transfer to unknown account online num,Suspicious
+Transferred to savings account online txn,Transfer
+Direct deposit salary payment acct,Salary
+Large cash withdrawal online ref,Suspicious
+Bank-to-bank transfer txn id,Transfer
+Unusual transfer to unknown account acct acct,Suspicious
+Bought groceries id ref,Purchase
+Direct deposit salary num num,Salary
+Payroll credit payment payment,Salary
+High-value transfer alert id id,Suspicious
+Purchased electronics acct payment,Purchase
+Unusual transfer to unknown account num payment,Suspicious
+Payroll credit acct online,Salary
+Transferred to savings account payment id,Transfer
+Account transfer initiated online payment,Transfer
+Payment refunded online acct,Refund
+Payroll credit online txn,Salary
+Refund for cancelled order payment ref,Refund
+Purchased electronics acct id,Purchase
+Purchased electronics id online,Purchase
+Refund credited acct id,Refund
+Purchased electronics txn online,Purchase
+Refund for cancelled order online num,Refund
+Direct deposit salary online acct,Salary
+Direct deposit salary txn acct,Salary
+Multiple rapid transactions txn txn,Suspicious
+Direct deposit salary txn payment,Salary
+Account transfer initiated num num,Transfer
+Salary transferred id txn,Salary
+Unusual transfer to unknown account txn id,Suspicious
+Refund from Amazon id id,Refund
+Paid for restaurant ref txn,Purchase
+Refund credited txn acct,Refund
+Large cash withdrawal id txn,Suspicious
+Transferred to savings account txn id,Transfer
+Payment at Amazon acct ref,Purchase
+Payment at Amazon txn online,Purchase
+Refund credited ref ref,Refund
+Monthly salary deposit online payment,Salary
+Large cash withdrawal id txn,Suspicious
+High-value transfer alert num id,Suspicious
+Online shopping payment num payment,Purchase
+Salary transferred payment ref,Salary
+Bought groceries payment ref,Purchase
+Purchased electronics ref num,Purchase
+Unusual transfer to unknown account txn id,Suspicious
+Monthly salary deposit acct payment,Salary
+Payment at Amazon txn txn,Purchase
+Bought groceries payment txn,Purchase
+Unusual transfer to unknown account online acct,Suspicious
+Returned product payment payment id,Refund
+Multiple rapid transactions txn txn,Suspicious
+Transferred to savings account id acct,Transfer
+Salary payment from employer id ref,Salary
+Multiple rapid transactions txn txn,Suspicious
+Unusual transfer to unknown account payment payment,Suspicious
+Internal funds transfer num payment,Transfer
+Transferred to savings account txn txn,Transfer
+Refund for cancelled order acct acct,Refund
+Payment at Amazon acct ref,Purchase
+Transfer to John Doe online acct,Transfer
+Monthly salary deposit id num,Salary
+Direct deposit salary id online,Salary
+Paid for restaurant ref online,Purchase
+Suspicious foreign transaction num payment,Suspicious
+Account transfer initiated acct acct,Transfer
+Large cash withdrawal online acct,Suspicious
+Refund credited txn ref,Refund
+Large cash withdrawal txn acct,Suspicious
+Bought groceries payment txn,Purchase
+Salary payment from employer online payment,Salary
+Refund credited acct num,Refund
+Suspicious foreign transaction online num,Suspicious
+Transfer to John Doe payment id,Transfer
+Payment refunded num txn,Refund
+Bank-to-bank transfer txn txn,Transfer
+Internal funds transfer payment payment,Transfer
+Account transfer initiated acct num,Transfer
+Online shopping payment payment id,Purchase
+Refund for cancelled order ref payment,Refund
+Refund for cancelled order payment acct,Refund
+Online shopping payment txn txn,Purchase
+Multiple rapid transactions txn txn,Suspicious
+Online shopping payment id ref,Purchase
+Suspicious foreign transaction id online,Suspicious
+Account transfer initiated acct num,Transfer
+Refund credited payment online,Refund
+Payroll credit online acct,Salary
+Internal funds transfer payment acct,Transfer
+Transfer to John Doe payment id,Transfer
+Paid for restaurant online ref,Purchase
+Refund from Amazon ref num,Refund
+Direct deposit salary online acct,Salary
+Payment refunded id txn,Refund
+Transfer to John Doe online online,Transfer
+Payroll credit online online,Salary
+Payment refunded online num,Refund
+Transfer to John Doe txn num,Transfer
+Paid for restaurant num online,Purchase
+Unusual transfer to unknown account txn num,Suspicious
+Monthly salary deposit online txn,Salary
+High-value transfer alert online online,Suspicious
+Salary transferred txn id,Salary
+Unusual transfer to unknown account payment id,Suspicious
+Unusual transfer to unknown account ref id,Suspicious
+Salary transferred ref online,Salary
+High-value transfer alert ref ref,Suspicious
+Bank-to-bank transfer num online,Transfer
+Bought groceries online online,Purchase
+Multiple rapid transactions ref ref,Suspicious
+Purchased electronics ref online,Purchase
+Salary transferred num txn,Salary
+High-value transfer alert txn online,Suspicious
+Account transfer initiated acct acct,Transfer
+Internal funds transfer id num,Transfer
+Payment refunded payment acct,Refund
+Refund credited num ref,Refund
+Refund credited id id,Refund
+Monthly salary deposit txn ref,Salary
+Refund credited online ref,Refund
+Transfer to John Doe txn acct,Transfer
+Refund for cancelled order id online,Refund
+Bought groceries ref ref,Purchase
+Refund for cancelled order online online,Refund
+Purchased electronics online num,Purchase
+Suspicious foreign transaction num txn,Suspicious
+Transfer to John Doe id num,Transfer
+Payment refunded ref payment,Refund
+Salary payment from employer online num,Salary
+Refund from Amazon txn id,Refund
+Salary transferred txn online,Salary
+Payroll credit ref txn,Salary
+Payroll credit num payment,Salary
+Direct deposit salary acct txn,Salary
+Internal funds transfer num online,Transfer
+Direct deposit salary num txn,Salary
+Online shopping payment num num,Purchase
+Purchased electronics ref ref,Purchase
+Paid for restaurant payment online,Purchase
+Monthly salary deposit ref id,Salary
+Suspicious foreign transaction id online,Suspicious
+Transfer to John Doe num acct,Transfer
+Paid for restaurant acct id,Purchase
+Returned product payment online id,Refund
+Unusual transfer to unknown account txn payment,Suspicious
+Multiple rapid transactions txn id,Suspicious
+Suspicious foreign transaction acct ref,Suspicious
+Paid for restaurant id num,Purchase
+Salary payment from employer id ref,Salary
+Monthly salary deposit txn id,Salary
+Multiple rapid transactions payment payment,Suspicious
+Monthly salary deposit num payment,Salary
+Suspicious foreign transaction txn acct,Suspicious
+Transfer to John Doe txn id,Transfer
+Direct deposit salary acct payment,Salary
+Internal funds transfer payment id,Transfer
+Salary transferred online txn,Salary
+High-value transfer alert payment id,Suspicious
+Monthly salary deposit num num,Salary
+Refund for cancelled order num online,Refund
+High-value transfer alert online online,Suspicious
+Returned product payment ref num,Refund
+Account transfer initiated txn online,Transfer
+Bank-to-bank transfer online acct,Transfer
+High-value transfer alert acct txn,Suspicious
+Payroll credit acct num,Salary
+Direct deposit salary payment payment,Salary
+Paid for restaurant payment txn,Purchase
+Refund from Amazon id id,Refund
+High-value transfer alert num id,Suspicious
+Payment at Amazon online num,Purchase
+Bought groceries num num,Purchase
+Transferred to savings account id online,Transfer
+Internal funds transfer id ref,Transfer
+Monthly salary deposit ref id,Salary
+Online shopping payment txn id,Purchase
+Direct deposit salary ref ref,Salary
+Suspicious foreign transaction acct txn,Suspicious
+Returned product payment payment ref,Refund
+Suspicious foreign transaction id txn,Suspicious
+Payment refunded id ref,Refund
+Bank-to-bank transfer txn payment,Transfer
+Payroll credit payment num,Salary
+Internal funds transfer payment acct,Transfer
+Direct deposit salary acct num,Salary
+Payment at Amazon txn num,Purchase
+Salary transferred id txn,Salary
+Online shopping payment payment online,Purchase
+Bought groceries ref num,Purchase
+Returned product payment payment payment,Refund
+Salary payment from employer num payment,Salary
+Salary transferred txn ref,Salary
+Direct deposit salary payment ref,Salary
+Transfer to John Doe num num,Transfer
+Account transfer initiated txn ref,Transfer
+Refund for cancelled order ref id,Refund
+Refund for cancelled order payment txn,Refund
+Transferred to savings account id payment,Transfer
+Refund from Amazon num txn,Refund
+Payment refunded id payment,Refund
+Bought groceries id online,Purchase
+Multiple rapid transactions online online,Suspicious
+Paid for restaurant num txn,Purchase
+Bought groceries acct online,Purchase
+Returned product payment online online,Refund
+Large cash withdrawal acct ref,Suspicious
+Refund for cancelled order online num,Refund
+High-value transfer alert online num,Suspicious
+High-value transfer alert num num,Suspicious
